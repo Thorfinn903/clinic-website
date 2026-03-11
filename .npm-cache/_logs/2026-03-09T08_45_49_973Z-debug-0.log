@@ -1,0 +1,637 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:E:\Shubham\New Ideas\clinic-website\.npmrc
+5 silly config load:file:C:\Users\shubham\.npmrc
+6 silly config load:file:C:\Users\shubham\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:E:\Shubham\New Ideas\clinic-website\.npm-cache\_logs\2026-03-09T08_45_49_973Z-
+10 verbose logfile E:\Shubham\New Ideas\clinic-website\.npm-cache\_logs\2026-03-09T08_45_49_973Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/npm 594ms
+14 silly idealTree buildDeps
+15 silly fetch manifest next@16.1.6
+16 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/next 370ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/next set size:undefined disposed:false
+19 silly fetch manifest @opentelemetry/api@^1.1.0
+20 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 61ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+23 silly fetch manifest @playwright/test@^1.51.1
+24 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 205ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:undefined disposed:false
+27 silly fetch manifest babel-plugin-react-compiler@*
+28 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 71ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:undefined disposed:false
+31 silly fetch manifest react@19.2.3
+32 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react 160ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+35 silly fetch manifest react-dom@19.2.3
+36 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/react-dom 167ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+39 silly fetch manifest sass@^1.3.0
+40 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/sass 66ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+43 silly placeDep ROOT next@16.1.6 REPLACE for: clinic-website@0.1.0 want: 16.1.6
+44 silly fetch manifest @next/swc-darwin-x64@16.1.6
+45 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+46 silly fetch manifest @next/swc-darwin-arm64@16.1.6
+47 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+48 silly fetch manifest @next/swc-linux-x64-gnu@16.1.6
+49 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+50 silly fetch manifest @next/swc-linux-x64-musl@16.1.6
+51 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+52 silly fetch manifest @next/swc-linux-arm64-gnu@16.1.6
+53 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+54 silly fetch manifest @next/swc-linux-arm64-musl@16.1.6
+55 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+56 silly fetch manifest @next/swc-win32-arm64-msvc@16.1.6
+57 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 217ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:undefined disposed:false
+60 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 453ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:undefined disposed:false
+62 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 550ms (cache miss)
+63 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:undefined disposed:false
+64 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 608ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:undefined disposed:false
+66 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 654ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:undefined disposed:false
+68 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 713ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:undefined disposed:false
+70 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 1211ms (cache miss)
+71 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:undefined disposed:false
+72 silly fetch manifest @tailwindcss/oxide-android-arm64@4.2.1
+73 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 334ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 set size:undefined disposed:false
+76 silly fetch manifest @tailwindcss/oxide-darwin-x64@4.2.1
+77 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 389ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 set size:undefined disposed:false
+80 silly fetch manifest @tailwindcss/oxide-freebsd-x64@4.2.1
+81 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 427ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 set size:undefined disposed:false
+84 silly fetch manifest @tailwindcss/oxide-linux-arm-gnueabihf@4.2.1
+85 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf cache-miss
+86 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf 154ms (cache miss)
+87 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf set size:undefined disposed:false
+88 silly fetch manifest @tailwindcss/oxide-linux-arm64-gnu@4.2.1
+89 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu cache-miss
+90 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu 207ms (cache miss)
+91 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu set size:undefined disposed:false
+92 silly fetch manifest @tailwindcss/oxide-linux-arm64-musl@4.2.1
+93 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl cache-miss
+94 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl 95ms (cache miss)
+95 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl set size:undefined disposed:false
+96 silly fetch manifest @tailwindcss/oxide-linux-x64-gnu@4.2.1
+97 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu cache-miss
+98 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu 113ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu set size:undefined disposed:false
+100 silly fetch manifest @tailwindcss/oxide-linux-x64-musl@4.2.1
+101 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl cache-miss
+102 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl 366ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl set size:undefined disposed:false
+104 silly fetch manifest @tailwindcss/oxide-wasm32-wasi@4.2.1
+105 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi cache-miss
+106 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi 376ms (cache miss)
+107 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi set size:undefined disposed:false
+108 silly fetch manifest @tailwindcss/oxide-win32-arm64-msvc@4.2.1
+109 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc cache-miss
+110 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc 97ms (cache miss)
+111 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc set size:undefined disposed:false
+112 silly fetch manifest @tailwindcss/oxide-darwin-arm64@4.2.1
+113 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 367ms (cache miss)
+115 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 set size:undefined disposed:false
+116 silly placeDep ROOT @tailwindcss/oxide-android-arm64@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+117 silly placeDep ROOT @tailwindcss/oxide-darwin-arm64@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+118 silly placeDep ROOT @tailwindcss/oxide-darwin-x64@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+119 silly placeDep ROOT @tailwindcss/oxide-freebsd-x64@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+120 silly placeDep ROOT @tailwindcss/oxide-linux-arm-gnueabihf@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+121 silly placeDep ROOT @tailwindcss/oxide-linux-arm64-gnu@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+122 silly placeDep ROOT @tailwindcss/oxide-linux-arm64-musl@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+123 silly placeDep ROOT @tailwindcss/oxide-linux-x64-gnu@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+124 silly placeDep ROOT @tailwindcss/oxide-linux-x64-musl@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+125 silly placeDep ROOT @tailwindcss/oxide-wasm32-wasi@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+126 silly placeDep ROOT @tailwindcss/oxide-win32-arm64-msvc@4.2.1 OK for: @tailwindcss/oxide@4.2.1 want: 4.2.1
+127 silly fetch manifest es-abstract@^1.24.0
+128 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-miss
+129 http fetch GET 200 https://registry.npmjs.org/es-abstract 55ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/es-abstract set size:undefined disposed:false
+131 silly placeDep node_modules/array-includes es-abstract@1.24.1 REPLACE for: array-includes@3.1.9 want: ^1.24.0
+132 silly fetch manifest es-abstract@^1.23.2
+133 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-miss
+134 http cache https://registry.npmjs.org/es-abstract 14ms (cache hit)
+135 silly packumentCache full:https://registry.npmjs.org/es-abstract set size:378584 disposed:false
+136 silly placeDep node_modules/array.prototype.findlast es-abstract@1.24.1 REPLACE for: array.prototype.findlast@1.2.5 want: ^1.23.2
+137 silly fetch manifest es-abstract@^1.23.9
+138 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+139 silly placeDep node_modules/array.prototype.findlastindex es-abstract@1.24.1 REPLACE for: array.prototype.findlastindex@1.2.6 want: ^1.23.9
+140 silly fetch manifest es-abstract@^1.23.5
+141 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+142 silly placeDep node_modules/array.prototype.flat es-abstract@1.24.1 REPLACE for: array.prototype.flat@1.3.3 want: ^1.23.5
+143 silly placeDep node_modules/array.prototype.flatmap es-abstract@1.24.1 REPLACE for: array.prototype.flatmap@1.3.3 want: ^1.23.5
+144 silly fetch manifest es-abstract@^1.23.3
+145 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+146 silly placeDep node_modules/array.prototype.tosorted es-abstract@1.24.1 REPLACE for: array.prototype.tosorted@1.1.4 want: ^1.23.3
+147 silly fetch manifest es-abstract@^1.24.1
+148 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+149 silly placeDep node_modules/es-iterator-helpers es-abstract@1.24.1 REPLACE for: es-iterator-helpers@1.2.2 want: ^1.24.1
+150 silly fetch manifest lightningcss-darwin-x64@1.31.1
+151 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 cache-miss
+152 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-x64 47ms (cache miss)
+153 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 set size:undefined disposed:false
+154 silly fetch manifest lightningcss-linux-x64-gnu@1.31.1
+155 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu cache-miss
+156 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-gnu 66ms (cache miss)
+157 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu set size:undefined disposed:false
+158 silly fetch manifest lightningcss-win32-arm64-msvc@1.31.1
+159 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-arm64-msvc 65ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc set size:undefined disposed:false
+162 silly fetch manifest lightningcss-darwin-arm64@1.31.1
+163 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-arm64 49ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 set size:undefined disposed:false
+166 silly fetch manifest lightningcss-linux-arm64-gnu@1.31.1
+167 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-gnu 48ms (cache miss)
+169 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu set size:undefined disposed:false
+170 silly fetch manifest lightningcss-linux-arm-gnueabihf@1.31.1
+171 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf 48ms (cache miss)
+173 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf set size:undefined disposed:false
+174 silly fetch manifest lightningcss-linux-arm64-musl@1.31.1
+175 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-musl 49ms (cache miss)
+177 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl set size:undefined disposed:false
+178 silly fetch manifest lightningcss-linux-x64-musl@1.31.1
+179 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-musl 253ms (cache miss)
+181 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl set size:undefined disposed:false
+182 silly fetch manifest lightningcss-freebsd-x64@1.31.1
+183 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 cache-miss
+184 http fetch GET 200 https://registry.npmjs.org/lightningcss-freebsd-x64 55ms (cache miss)
+185 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 set size:undefined disposed:false
+186 silly fetch manifest lightningcss-android-arm64@1.31.1
+187 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/lightningcss-android-arm64 38ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 set size:undefined disposed:false
+190 silly placeDep ROOT lightningcss-android-arm64@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+191 silly placeDep ROOT lightningcss-darwin-arm64@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+192 silly placeDep ROOT lightningcss-darwin-x64@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+193 silly placeDep ROOT lightningcss-freebsd-x64@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+194 silly placeDep ROOT lightningcss-linux-arm-gnueabihf@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+195 silly placeDep ROOT lightningcss-linux-arm64-gnu@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+196 silly placeDep ROOT lightningcss-linux-arm64-musl@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+197 silly placeDep ROOT lightningcss-linux-x64-gnu@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+198 silly placeDep ROOT lightningcss-linux-x64-musl@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+199 silly placeDep ROOT lightningcss-win32-arm64-msvc@1.31.1 OK for: lightningcss@1.31.1 want: 1.31.1
+200 silly placeDep ROOT @next/swc-darwin-arm64@16.1.6 OK for: next@16.1.6 want: 16.1.6
+201 silly placeDep ROOT @next/swc-darwin-x64@16.1.6 OK for: next@16.1.6 want: 16.1.6
+202 silly placeDep ROOT @next/swc-linux-arm64-gnu@16.1.6 OK for: next@16.1.6 want: 16.1.6
+203 silly placeDep ROOT @next/swc-linux-arm64-musl@16.1.6 OK for: next@16.1.6 want: 16.1.6
+204 silly placeDep ROOT @next/swc-linux-x64-gnu@16.1.6 OK for: next@16.1.6 want: 16.1.6
+205 silly placeDep ROOT @next/swc-linux-x64-musl@16.1.6 OK for: next@16.1.6 want: 16.1.6
+206 silly placeDep ROOT @next/swc-win32-arm64-msvc@16.1.6 OK for: next@16.1.6 want: 16.1.6
+207 silly placeDep node_modules/object.fromentries es-abstract@1.24.1 REPLACE for: object.fromentries@2.0.8 want: ^1.23.2
+208 silly placeDep node_modules/object.groupby es-abstract@1.24.1 REPLACE for: object.groupby@1.0.3 want: ^1.23.2
+209 silly placeDep node_modules/string.prototype.includes es-abstract@1.24.1 REPLACE for: string.prototype.includes@2.0.1 want: ^1.23.3
+210 silly fetch manifest es-abstract@^1.23.6
+211 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+212 silly placeDep node_modules/string.prototype.matchall es-abstract@1.24.1 REPLACE for: string.prototype.matchall@4.0.12 want: ^1.23.6
+213 silly fetch manifest es-abstract@^1.17.5
+214 silly packumentCache full:https://registry.npmjs.org/es-abstract cache-hit
+215 silly placeDep node_modules/string.prototype.repeat es-abstract@1.24.1 REPLACE for: string.prototype.repeat@1.0.0 want: ^1.17.5
+216 silly fetch manifest @unrs/resolver-binding-win32-arm64-msvc@1.11.1
+217 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc cache-miss
+218 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc 86ms (cache miss)
+219 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc set size:undefined disposed:false
+220 silly fetch manifest @unrs/resolver-binding-win32-ia32-msvc@1.11.1
+221 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc cache-miss
+222 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc 71ms (cache miss)
+223 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc set size:undefined disposed:false
+224 silly fetch manifest @unrs/resolver-binding-linux-x64-gnu@1.11.1
+225 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu cache-miss
+226 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu 71ms (cache miss)
+227 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu set size:undefined disposed:false
+228 silly fetch manifest @unrs/resolver-binding-linux-x64-musl@1.11.1
+229 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl cache-miss
+230 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl 66ms (cache miss)
+231 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl set size:undefined disposed:false
+232 silly fetch manifest @unrs/resolver-binding-freebsd-x64@1.11.1
+233 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 cache-miss
+234 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 66ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 set size:undefined disposed:false
+236 silly fetch manifest @unrs/resolver-binding-android-arm64@1.11.1
+237 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 cache-miss
+238 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 1138ms (cache miss)
+239 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 set size:undefined disposed:false
+240 silly fetch manifest @unrs/resolver-binding-linux-arm64-gnu@1.11.1
+241 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu cache-miss
+242 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu 74ms (cache miss)
+243 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu set size:undefined disposed:false
+244 silly fetch manifest @unrs/resolver-binding-linux-arm64-musl@1.11.1
+245 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl cache-miss
+246 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl 83ms (cache miss)
+247 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl set size:undefined disposed:false
+248 silly fetch manifest @unrs/resolver-binding-android-arm-eabi@1.11.1
+249 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi cache-miss
+250 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi 81ms (cache miss)
+251 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi set size:undefined disposed:false
+252 silly fetch manifest @unrs/resolver-binding-linux-arm-gnueabihf@1.11.1
+253 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf cache-miss
+254 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf 91ms (cache miss)
+255 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf set size:undefined disposed:false
+256 silly fetch manifest @unrs/resolver-binding-linux-arm-musleabihf@1.11.1
+257 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf cache-miss
+258 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf 352ms (cache miss)
+259 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf set size:undefined disposed:false
+260 silly fetch manifest @unrs/resolver-binding-linux-ppc64-gnu@1.11.1
+261 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu cache-miss
+262 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu 69ms (cache miss)
+263 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu set size:undefined disposed:false
+264 silly fetch manifest @unrs/resolver-binding-linux-riscv64-gnu@1.11.1
+265 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu cache-miss
+266 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu 77ms (cache miss)
+267 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu set size:undefined disposed:false
+268 silly fetch manifest @unrs/resolver-binding-linux-riscv64-musl@1.11.1
+269 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl cache-miss
+270 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl 658ms (cache miss)
+271 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl set size:undefined disposed:false
+272 silly fetch manifest @unrs/resolver-binding-linux-s390x-gnu@1.11.1
+273 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu cache-miss
+274 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu 70ms (cache miss)
+275 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu set size:undefined disposed:false
+276 silly fetch manifest @unrs/resolver-binding-darwin-x64@1.11.1
+277 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 cache-miss
+278 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 77ms (cache miss)
+279 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 set size:undefined disposed:false
+280 silly fetch manifest @unrs/resolver-binding-darwin-arm64@1.11.1
+281 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 cache-miss
+282 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 55ms (cache miss)
+283 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 set size:undefined disposed:false
+284 silly fetch manifest @unrs/resolver-binding-wasm32-wasi@1.11.1
+285 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-wasm32-wasi cache-miss
+286 http fetch GET 200 https://registry.npmjs.org/@unrs%2fresolver-binding-wasm32-wasi 330ms (cache miss)
+287 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-wasm32-wasi set size:undefined disposed:false
+288 silly placeDep ROOT @unrs/resolver-binding-android-arm-eabi@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+289 silly placeDep ROOT @unrs/resolver-binding-android-arm64@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+290 silly placeDep ROOT @unrs/resolver-binding-darwin-arm64@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+291 silly placeDep ROOT @unrs/resolver-binding-darwin-x64@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+292 silly placeDep ROOT @unrs/resolver-binding-freebsd-x64@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+293 silly placeDep ROOT @unrs/resolver-binding-linux-arm-gnueabihf@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+294 silly placeDep ROOT @unrs/resolver-binding-linux-arm-musleabihf@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+295 silly placeDep ROOT @unrs/resolver-binding-linux-arm64-gnu@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+296 silly placeDep ROOT @unrs/resolver-binding-linux-arm64-musl@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+297 silly placeDep ROOT @unrs/resolver-binding-linux-ppc64-gnu@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+298 silly placeDep ROOT @unrs/resolver-binding-linux-riscv64-gnu@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+299 silly placeDep ROOT @unrs/resolver-binding-linux-riscv64-musl@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+300 silly placeDep ROOT @unrs/resolver-binding-linux-s390x-gnu@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+301 silly placeDep ROOT @unrs/resolver-binding-linux-x64-gnu@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+302 silly placeDep ROOT @unrs/resolver-binding-linux-x64-musl@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+303 silly placeDep ROOT @unrs/resolver-binding-wasm32-wasi@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+304 silly placeDep ROOT @unrs/resolver-binding-win32-arm64-msvc@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+305 silly placeDep ROOT @unrs/resolver-binding-win32-ia32-msvc@1.11.1 OK for: unrs-resolver@1.11.1 want: 1.11.1
+306 silly fetch manifest @napi-rs/wasm-runtime@^0.2.11
+307 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime cache-miss
+308 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fwasm-runtime 1073ms (cache miss)
+309 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime set size:undefined disposed:false
+310 silly placeDep ROOT @napi-rs/wasm-runtime@0.2.12 OK for: @unrs/resolver-binding-wasm32-wasi@1.11.1 want: ^0.2.11
+311 silly fetch manifest @emnapi/core@^1.4.3
+312 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore cache-miss
+313 silly fetch manifest @emnapi/runtime@^1.4.3
+314 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+315 silly fetch manifest @tybys/wasm-util@^0.10.0
+316 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util cache-miss
+317 http fetch GET 200 https://registry.npmjs.org/@tybys%2fwasm-util 553ms (cache miss)
+318 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util set size:undefined disposed:false
+319 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 557ms (cache miss)
+320 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+321 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fcore 559ms (cache miss)
+322 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore set size:undefined disposed:false
+323 silly placeDep ROOT @emnapi/core@1.8.1 OK for: @napi-rs/wasm-runtime@0.2.12 want: ^1.4.3
+324 silly placeDep ROOT @emnapi/runtime@1.8.1 OK for: @napi-rs/wasm-runtime@0.2.12 want: ^1.4.3
+325 silly placeDep ROOT @tybys/wasm-util@0.10.1 OK for: @napi-rs/wasm-runtime@0.2.12 want: ^0.10.0
+326 silly fetch manifest @emnapi/wasi-threads@1.1.0
+327 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads cache-miss
+328 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fwasi-threads 62ms (cache miss)
+329 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads set size:undefined disposed:false
+330 silly placeDep ROOT @emnapi/wasi-threads@1.1.0 OK for: @emnapi/core@1.8.1 want: 1.1.0
+331 silly reify mark retired [ 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\next' ]
+332 silly reify mark retired [
+332 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-darwin-arm64'
+332 silly reify ]
+333 silly reify mark retired [
+333 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-darwin-x64'
+333 silly reify ]
+334 silly reify mark retired [
+334 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-arm64-musl'
+334 silly reify ]
+335 silly reify mark retired [
+335 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-arm64-gnu'
+335 silly reify ]
+336 silly reify mark retired [
+336 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-x64-gnu'
+336 silly reify ]
+337 silly reify mark retired [
+337 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-x64-musl'
+337 silly reify ]
+338 silly reify mark retired [
+338 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-win32-arm64-msvc'
+338 silly reify ]
+339 silly reify mark retired [
+339 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\acorn',
+339 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn',
+339 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn.cmd',
+339 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn.ps1'
+339 silly reify ]
+340 silly reify mark retired [
+340 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array-includes\\node_modules\\es-abstract'
+340 silly reify ]
+341 silly reify mark retired [
+341 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlast\\node_modules\\es-abstract'
+341 silly reify ]
+342 silly reify mark retired [
+342 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flat\\node_modules\\es-abstract'
+342 silly reify ]
+343 silly reify mark retired [
+343 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flatmap\\node_modules\\es-abstract'
+343 silly reify ]
+344 silly reify mark retired [
+344 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlastindex\\node_modules\\es-abstract'
+344 silly reify ]
+345 silly reify mark retired [
+345 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.tosorted\\node_modules\\es-abstract'
+345 silly reify ]
+346 silly reify mark retired [
+346 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\baseline-browser-mapping',
+346 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping',
+346 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+346 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+346 silly reify ]
+347 silly reify mark retired [
+347 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\browserslist',
+347 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist',
+347 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist.cmd',
+347 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist.ps1'
+347 silly reify ]
+348 silly reify mark retired [
+348 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\es-iterator-helpers\\node_modules\\es-abstract'
+348 silly reify ]
+349 silly reify mark retired [
+349 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint',
+349 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint',
+349 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint.cmd',
+349 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint.ps1'
+349 silly reify ]
+350 silly reify mark retired [
+350 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\resolve',
+350 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve',
+350 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve.cmd',
+350 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve.ps1'
+350 silly reify ]
+351 silly reify mark retired [
+351 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\semver',
+351 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver',
+351 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver.cmd',
+351 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver.ps1'
+351 silly reify ]
+352 silly reify mark retired [
+352 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\jiti',
+352 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti',
+352 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti.cmd',
+352 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti.ps1'
+352 silly reify ]
+353 silly reify mark retired [
+353 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\jsesc',
+353 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc',
+353 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc.cmd',
+353 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc.ps1'
+353 silly reify ]
+354 silly reify mark retired [
+354 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\js-yaml',
+354 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml',
+354 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml.cmd',
+354 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml.ps1'
+354 silly reify ]
+355 silly reify mark retired [
+355 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\json5',
+355 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5',
+355 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5.cmd',
+355 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5.ps1'
+355 silly reify ]
+356 silly reify mark retired [
+356 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\loose-envify',
+356 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify',
+356 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify.cmd',
+356 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify.ps1'
+356 silly reify ]
+357 silly reify mark retired [
+357 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\nanoid',
+357 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid',
+357 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid.cmd',
+357 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid.ps1'
+357 silly reify ]
+358 silly reify mark retired [
+358 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\napi-postinstall',
+358 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall',
+358 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall.cmd',
+358 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall.ps1'
+358 silly reify ]
+359 silly reify mark retired [
+359 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.groupby\\node_modules\\es-abstract'
+359 silly reify ]
+360 silly reify mark retired [
+360 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.fromentries\\node_modules\\es-abstract'
+360 silly reify ]
+361 silly reify mark retired [
+361 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\resolve',
+361 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve',
+361 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve.cmd',
+361 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve.ps1'
+361 silly reify ]
+362 silly reify mark retired [
+362 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\semver',
+362 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver',
+362 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver.cmd',
+362 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver.ps1'
+362 silly reify ]
+363 silly reify mark retired [
+363 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\semver',
+363 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver',
+363 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver.cmd',
+363 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver.ps1'
+363 silly reify ]
+364 silly reify mark retired [
+364 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.matchall\\node_modules\\es-abstract'
+364 silly reify ]
+365 silly reify mark retired [
+365 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.includes\\node_modules\\es-abstract'
+365 silly reify ]
+366 silly reify mark retired [
+366 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.repeat\\node_modules\\es-abstract'
+366 silly reify ]
+367 silly reify mark retired [
+367 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\json5',
+367 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5',
+367 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5.cmd',
+367 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5.ps1'
+367 silly reify ]
+368 silly reify mark retired [
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\typescript',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc.cmd',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc.ps1',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver.cmd',
+368 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver.ps1'
+368 silly reify ]
+369 silly reify mark retired [
+369 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\update-browserslist-db',
+369 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db',
+369 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db.cmd',
+369 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db.ps1'
+369 silly reify ]
+370 silly reify mark retired [
+370 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\which',
+370 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which',
+370 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which.cmd',
+370 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which.ps1'
+370 silly reify ]
+371 silly reify mark retired [
+371 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@babel\\parser',
+371 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser',
+371 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser.cmd',
+371 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser.ps1'
+371 silly reify ]
+372 silly reify mark retired [
+372 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\semver',
+372 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver',
+372 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver.cmd',
+372 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver.ps1'
+372 silly reify ]
+373 silly reify moves {
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\next': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.next-Jbj3IaGa',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-darwin-arm64': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-darwin-arm64-3FZEN5Yo',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-darwin-x64': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-darwin-x64-SNaCBG2d',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-arm64-musl': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-linux-arm64-musl-i7cvR27P',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-arm64-gnu': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-linux-arm64-gnu-QFBwH6Xs',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-x64-gnu': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-linux-x64-gnu-ZTyeu8k4',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-linux-x64-musl': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-linux-x64-musl-WfBt3A5K',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\swc-win32-arm64-msvc': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@next\\.swc-win32-arm64-msvc-ibBBtjKV',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\acorn': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.acorn-JB9ndtcF',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.acorn-ws0itGWu',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.acorn.cmd-Sl5HpPd6',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\acorn.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.acorn.ps1-6l49w3bE',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array-includes\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array-includes\\node_modules\\.es-abstract-JgS7QsNK',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlast\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlast\\node_modules\\.es-abstract-1qZm4akd',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flat\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flat\\node_modules\\.es-abstract-m23pxpso',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flatmap\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.flatmap\\node_modules\\.es-abstract-QEWRurFB',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlastindex\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.findlastindex\\node_modules\\.es-abstract-fMYXvTtT',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.tosorted\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\array.prototype.tosorted\\node_modules\\.es-abstract-mN96u6Xq',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\baseline-browser-mapping': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.baseline-browser-mapping-bjTgI4gc',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.baseline-browser-mapping-rLKFw1Ih',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.baseline-browser-mapping.cmd-o8heoPfS',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.baseline-browser-mapping.ps1-eTwkToUm',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\browserslist': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.browserslist-x1S1nP9c',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.browserslist-KpPiLd6m',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.browserslist.cmd-nz0i8veJ',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\browserslist.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.browserslist.ps1-VzzixmB0',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\es-iterator-helpers\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\es-iterator-helpers\\node_modules\\.es-abstract-BqVdeu4M',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.eslint-VFWrZAZj',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.eslint-9QCF8Moc',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.eslint.cmd-PBaaQQLi',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\eslint.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.eslint.ps1-qKFWmRmZ',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\resolve': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.resolve-NvBeQK2a',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.resolve-wAZmZLBa',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.resolve.cmd-e0cmXflx',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\resolve.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.resolve.ps1-D5cZqEC8',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.semver-vBMRqajP',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\.semver-suQYIY4e',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\.semver.cmd-Vs6C680D',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\semver.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\is-bun-module\\node_modules\\.bin\\.semver.ps1-pA4Pig0q',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\jiti': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.jiti-c5MCmxuO',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jiti-lCLVGQLe',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jiti.cmd-9FYv3fpD',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jiti.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jiti.ps1-JoeLCgNG',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\jsesc': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.jsesc-hdhAAszj',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jsesc-jhX6NLVE',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jsesc.cmd-p1qk0roN',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\jsesc.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.jsesc.ps1-3IMVrtzE',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\js-yaml': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.js-yaml-sHM1kz58',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.js-yaml-SplnHgI9',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.js-yaml.cmd-mMSpcPay',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\js-yaml.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.js-yaml.ps1-wl4k38sG',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\json5': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.json5-PrCCjsS7',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.json5-DioWAVwE',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.json5.cmd-4pNreHfp',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\json5.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.json5.ps1-CZatzCR5',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\loose-envify': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.loose-envify-jBVlydDH',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.loose-envify-mi9M2xOa',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.loose-envify.cmd-aGc0YoWK',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\loose-envify.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.loose-envify.ps1-bIklcejJ',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\nanoid': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.nanoid-YYUeY7xt',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.nanoid-ZrbXKzHn',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.nanoid.cmd-bbeyHtJA',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\nanoid.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.nanoid.ps1-8xdh1uH8',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\napi-postinstall': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.napi-postinstall-rikuSbwL',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.napi-postinstall-nzksP36x',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.napi-postinstall.cmd-qVfFcYRp',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\napi-postinstall.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.napi-postinstall.ps1-i3Xsxh0k',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.groupby\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.groupby\\node_modules\\.es-abstract-xBpHdsXA',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.fromentries\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\object.fromentries\\node_modules\\.es-abstract-vFOaaide',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\resolve': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.resolve-DDlvl5jR',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.resolve-jTYob7U2',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.resolve.cmd-VgZoPF66',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\resolve.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.resolve.ps1-kdicawBH',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.semver-bo9Q6BF0',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.semver-LsFWqIsA',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.semver.cmd-4kW1UR3S',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\semver.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.semver.ps1-7uv4cmTD',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.semver-IOEyMizm',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\.semver-RMa0usyG',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\.semver.cmd-ZIVlK1Xe',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\semver.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\sharp\\node_modules\\.bin\\.semver.ps1-HZVNY0cf',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.matchall\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.matchall\\node_modules\\.es-abstract-LfXSGGGY',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.includes\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.includes\\node_modules\\.es-abstract-w0WA7b88',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.repeat\\node_modules\\es-abstract': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\string.prototype.repeat\\node_modules\\.es-abstract-EeXyyjEv',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\json5': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.json5-5vn14Cf1',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\.json5-lH9zenJv',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\.json5.cmd-t46X0eym',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\json5.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\tsconfig-paths\\node_modules\\.bin\\.json5.ps1-bG8E34xv',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\typescript': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.typescript-yhcsqLH0',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsc-NKrZ9E1Y',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsc.cmd-hR7GIrIi',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsc.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsc.ps1-pPaLqezr',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsserver-wnbcEw8y',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsserver.cmd-vkDPMIlW',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\tsserver.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.tsserver.ps1-GbyzRCPt',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\update-browserslist-db': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.update-browserslist-db-ep5hQdeC',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.update-browserslist-db-YTRdcyMV',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.update-browserslist-db.cmd-pZT3qNI8',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\update-browserslist-db.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.update-browserslist-db.ps1-7hXkBtuo',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\which': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.which-aiUuJkCd',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.node-which-7jNgnz4u',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.node-which.cmd-XwB4g5Il',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\node-which.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.node-which.ps1-iphnhzjW',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@babel\\parser': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@babel\\.parser-eYF5mKdn',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.parser-3zXJBTgu',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.parser.cmd-wHoc5RBh',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\parser.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\.bin\\.parser.ps1-s6MJ30zT',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.semver-BHlY49eg',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\.semver-rqOIcgFZ',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver.cmd': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\.semver.cmd-hnGk3ub1',
+373 silly reify   'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\semver.ps1': 'E:\\Shubham\\New Ideas\\clinic-website\\node_modules\\@typescript-eslint\\typescript-estree\\node_modules\\.bin\\.semver.ps1-1UwR8fpk'
+373 silly reify }
