@@ -148,7 +148,6 @@ export default function TrustSection() {
             "🏛️ Indian Medical Association",
             "🩺 National Health Authority",
             "🏥 State Medical Council",
-            "⭐ Google Verified Clinic",
           ].map((badge) => (
             <span
               key={badge}

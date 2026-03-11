@@ -31,6 +31,8 @@ const values = [
   { icon: "🌱", title: "Continuous Growth", desc: "Our team regularly updates their knowledge through training, conferences, and certifications." },
 ];
 
+// ── Team data — REPLACE with your clinic's real doctor details ──────────────
+// Each entry: name (string), role, quals, exp, icon (emoji)
 const team = [
   {
     name: clinicInfo.doctor,
@@ -40,24 +42,27 @@ const team = [
     icon: "👨‍⚕️",
   },
   {
-    name: "Dr. Priya Mehta",
+    // TODO: replace with your dental surgeon's details
+    name: "Your Dental Surgeon",
     role: "Dental Surgeon",
     quals: "BDS, MDS — Dentistry",
-    exp: "8+ Years Experience",
+    exp: "— Years Experience",
     icon: "🦷",
   },
   {
-    name: "Dr. Anita Sharma",
+    // TODO: replace with your dermatologist's details
+    name: "Your Dermatologist",
     role: "Dermatologist",
     quals: "MBBS, MD — Dermatology",
-    exp: "7+ Years Experience",
+    exp: "— Years Experience",
     icon: "✨",
   },
   {
-    name: "Dr. Suresh Patel",
+    // TODO: replace with your physiotherapist's details
+    name: "Your Physiotherapist",
     role: "Physiotherapist",
     quals: "BPT, MPT — Physiotherapy",
-    exp: "6+ Years Experience",
+    exp: "— Years Experience",
     icon: "🏃",
   },
 ];
@@ -66,7 +71,7 @@ export default function AboutPage() {
   return (
     <>
       {/* ── Hero ── */}
-      <section className="bg-gradient-to-br from-blue-600 to-cyan-600 text-white py-20">
+      <section className="bg-gradient-to-br from-indigo-700 via-blue-700 to-blue-600 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav
             className="flex items-center gap-2 text-sm text-blue-200 mb-6"

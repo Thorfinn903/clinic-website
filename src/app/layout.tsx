@@ -1,9 +1,16 @@
 import "./globals.css";
+import { Inter } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MobileActions from "@/components/MobileActions";
 import { clinicInfo } from "@/data/clinic";
 import type { Metadata } from "next";
+
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
 
 // ── Global SEO Metadata ───────────────────────────────────────────────────────
 export const metadata: Metadata = {
@@ -110,7 +117,7 @@ export default function RootLayout({
       <head>
         <JsonLd />
       </head>
-      <body className="flex flex-col min-h-screen bg-slate-50 text-slate-900 antialiased">
+      <body className={`${inter.variable} font-sans flex flex-col min-h-screen bg-slate-50 text-slate-900 antialiased`}>
         <Navbar />
         <main className="flex-1 pb-16 md:pb-0">{children}</main>
         <Footer />

@@ -10,14 +10,6 @@
 !.yarn/releases
 !.yarn/versions
 
-# npm local cache
-.npm-cache/
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
 # testing
 /coverage
 
@@ -31,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+.npm-cache
 
 # debug
 npm-debug.log*

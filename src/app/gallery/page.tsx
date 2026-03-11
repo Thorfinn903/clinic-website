@@ -19,7 +19,7 @@ export default function GalleryPage() {
   return (
     <>
       {/* ── Hero Banner ── */}
-      <section className="bg-gradient-to-br from-blue-600 to-cyan-600 text-white py-20">
+      <section className="bg-gradient-to-br from-teal-600 via-emerald-600 to-cyan-600 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb */}
           <nav
