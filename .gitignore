@@ -10,6 +10,14 @@
 !.yarn/releases
 !.yarn/versions
 
+# npm local cache
+.npm-cache/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
 # testing
 /coverage
 
